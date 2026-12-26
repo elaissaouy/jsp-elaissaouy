@@ -1,0 +1,19 @@
+# Maven generated files
+target/
+
+# IDE settings
+.idea/
+.vscode/
+
+# Eclipse settings
+.classpath
+.project
+.settings/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Temporary and log files
+*.log
+*.tmp
