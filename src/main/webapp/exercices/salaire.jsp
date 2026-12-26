@@ -1,4 +1,5 @@
 
+
 <!DOCTYPE html>
 <html>
 <head>
@@ -7,8 +8,7 @@
 </head>
 <body>
 
-    <h1>Fiche de salaire</h1>
-
+    <h1>Fiche de Salaire :</h1>
     <%
         // Informations de l'employé
         String nom = "Ahmed";
@@ -25,19 +25,16 @@
         double salaireNet = salaireBrut - retenue;
     %>
 
-    <h2>Informations de l'employé</h2>
+    <h2>Informations de l'employe</h2>
 
     <p>Nom : <%= nom %></p>
 
     <p>Salaire de base : <%= salaireBase %> DH</p>
 
     <p>Prime : <%= prime %> DH</p>
-
     <p>Retenue : <%= retenue %> DH</p>
-
     <hr>
-
-    <h2>Résultat du calcul</h2>
+    <h2>Resultat du calcul</h2>
     <p>Salaire brut : <%= salaireBrut %> DH</p>
     <p>Salaire net : <%= salaireNet %> DH</p>
 
