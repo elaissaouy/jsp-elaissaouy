@@ -1,29 +1,33 @@
 
 <%@ page contentType="text/html; charset=UTF-8" %>
-
+<!DOCTYPE html>
 <html>
 <head>
-    <title>Facture</title>
+    <meta charset="UTF-8">
+    <title>Calcul d'une facture</title>
 </head>
 <body>
 
-    <h1>Informatique Shop</h1>
+    <h1>Facture</h1>
 
-    <p>Prix unitaire : 150 DH</p>
+    <%
+        String magasin = "Info Shop";
 
-    <p>Quantité : 3</p>
+        double prix = 150;
+        int quantite = 3;
+        double livraison = 25;
 
-    <p>Frais de livraison : 25 DH</p>
+        double total = prix * quantite;
+        double montantFinal = total + livraison;
+    %>
 
-    <p>
-        Total des articles :
-        <%= 150 * 3 %> DH
-    </p>
+    <h2><%= magasin %></h2>
 
-    <p>
-        Total à payer :
-        <%= (150 * 3) + 25 %> DH
-    </p>
+    <p>Prix d'un article : <%= prix %> DH</p>
+    <p>Quantité achetée : <%= quantite %></p>
+    <p>Montant total des articles : <%= total %> DH</p>
+    <p>Frais de livraison : <%= livraison %> DH</p>
+    <h3>Montant total à payer : <%= montantFinal %> DH</h3>
 
 </body>
 </html>
